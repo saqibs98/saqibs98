@@ -1,6 +1,6 @@
 # Hi, I'm Saqib 👋
  
-**Principal Full-Stack Engineer** · React · Next.js · NestJS · PostgreSQL · TypeScript
+**Senior Full-Stack Engineer** · React · Next.js · NestJS · PostgreSQL · TypeScript
 
 📍 Ilmenau, Germany · Open to full-stack / frontend roles in Germany (on-site, hybrid, remote)
  
